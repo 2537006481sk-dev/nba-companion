@@ -1,3 +1,13 @@
+---
+title: NBA LIVE 观赛中心
+emoji: 🏀
+colorFrom: indigo
+colorTo: gray
+sdk: docker
+app_port: 7860
+pinned: false
+---
+
 # NBA LIVE · 观赛中心（PWA MVP）
 
 一套电脑/安卓手机通用的 NBA 观赛陪看网页。第一版包括：
