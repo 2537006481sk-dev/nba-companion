@@ -1,0 +1,18 @@
+services:
+  backend:
+    build: ./backend
+    container_name: nba-companion-backend
+    restart: unless-stopped
+    env_file:
+      - ./backend/.env
+    expose:
+      - "8000"
+
+  frontend:
+    build: ./frontend
+    container_name: nba-companion-frontend
+    restart: unless-stopped
+    depends_on:
+      - backend
+    ports:
+      - "8080:80"

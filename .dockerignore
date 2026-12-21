@@ -1,0 +1,12 @@
+# Never ship local dependencies or build output into the image context.
+**/node_modules
+**/dist
+**/.venv
+**/__pycache__
+**/*.py[cod]
+.git
+.gitignore
+.env
+**/.env
+.DS_Store
+*.zip

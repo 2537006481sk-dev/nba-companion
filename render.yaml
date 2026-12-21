@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: nba-companion
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: SCOREBOARD_CACHE_TTL
+        value: "12"
+      - key: BOXSCORE_CACHE_TTL
+        value: "8"
+      - key: PLAYBYPLAY_CACHE_TTL
+        value: "8"
